@@ -15,6 +15,7 @@ We also build Android apps, web apps and websites for clients.
 | <img src="assets/novra-icon.png" width="44" alt=""> | **[Novra](https://naqara.dev/apps/novra/)**<br>A cleaner that deletes nothing until you approve the list. No internet permission on Android; open source on the Mac. | [Android](https://play.google.com/store/apps/details?id=com.naqara.novra) · [Mac](https://naqara.dev/apps/novra/mac/) · [Source](https://github.com/Naqara-Dev/novra) |
 | <img src="assets/clavra-icon.png" width="44" alt=""> | **[Clavra](https://clavra.naqara.dev)**<br>An SSH client that knows which servers are production, and asks before a command you can't take back. | [Mac](https://clavra.naqara.dev) · [Source](https://github.com/Naqara-Dev/clavra) |
 | <img src="assets/zefra-icon.png" width="44" alt=""> | **[Zefra](https://github.com/Naqara-Dev/Zefra)**<br>Temperatures, fan control and diagnostics for the Mac, with rules you set and a warning when one part runs hot on its own. New, and tested on one Mac so far. | [Mac](https://github.com/Naqara-Dev/Zefra/releases/latest) · [Source](https://github.com/Naqara-Dev/Zefra) |
+| <img src="assets/hantra-icon.png" width="44" alt=""> | **[Hantra](https://github.com/Naqara-Dev/Hantra)**<br>Ships your web apps to your own server. No terminal, no YAML, no monthly platform bill. | Mac · Windows · Linux · [Source](https://github.com/Naqara-Dev/Hantra) |
 | <img src="assets/easytolearn-icon.png" width="44" alt=""> | **[EasyToLearn](https://www.easytolearn.id/)**<br>Learn Node.js and web automation instead of buying bots. 100+ members since 2019. | Web |
 | <img src="assets/firestore-icon.svg" width="44" alt=""> | **[Firestore Playground](https://firebaseplayground.online/)**<br>Browse, query and edit a Firestore database without writing code. | Web · [Source](https://github.com/M1n007/firestor-playground) |
 
@@ -40,6 +41,13 @@ Swift 6 and SwiftUI, MIT licensed. New and tested on one Mac so far, so reports 
 [![Latest release](https://img.shields.io/github/v/release/Naqara-Dev/Zefra?label=Zefra&color=2a44d2)](https://github.com/Naqara-Dev/Zefra/releases/latest)
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-3D7BF7)
 ![License MIT](https://img.shields.io/badge/license-MIT-A9B8FF)
+
+**[Hantra](https://github.com/Naqara-Dev/Hantra)**: a desktop app that ships your web apps to your own server. Pick a folder, pick a server, press Deploy.
+Go, Wails 3 and Svelte 5, built on [Kamal 2](https://kamal-deploy.org).
+
+![macOS](https://img.shields.io/badge/macOS-3D7BF7)
+![Windows](https://img.shields.io/badge/Windows-3D7BF7)
+![Linux](https://img.shields.io/badge/Linux-3D7BF7)
 
 ## Work with us
 
